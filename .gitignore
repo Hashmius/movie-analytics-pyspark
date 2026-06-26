@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Spark Output
+output/top_movies/
+output/genre_stats/
+output/yearly_stats/
+
+# Spark Temporary Files
+metastore_db/
+spark-warehouse/
+
+# Generated large dataset
+data/movies_large.csv
+
+# Logs
+*.log
